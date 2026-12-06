@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-MODEL_ID="${MODEL_ID:-Qwen/Qwen3-4B}"
+MODEL_ID="${MODEL_ID:-Qwen/Qwen3.5-4B}"
 MERGED_MODEL_DIR="${MERGED_MODEL_DIR:-}"
 OUTPUT_DIR="${OUTPUT_DIR:-models}"
 QUANT_TYPES="${QUANT_TYPES:-F16 Q8_0 Q4_K_M}"

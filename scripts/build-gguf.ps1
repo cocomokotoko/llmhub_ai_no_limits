@@ -1,6 +1,6 @@
 $ErrorActionPreference = "Stop"
 
-$ModelId = if ($env:MODEL_ID) { $env:MODEL_ID } else { "Qwen/Qwen3-4B" }
+$ModelId = if ($env:MODEL_ID) { $env:MODEL_ID } else { "Qwen/Qwen3.5-4B" }
 $MergedModelDir = $env:MERGED_MODEL_DIR
 $OutputDir = if ($env:OUTPUT_DIR) { $env:OUTPUT_DIR } else { "models" }
 $QuantTypes = if ($env:QUANT_TYPES) { $env:QUANT_TYPES -split "\s+" } else { @("F16", "Q8_0", "Q4_K_M") }
